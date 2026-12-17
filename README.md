@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-16 by Bank of Lithuania — 87 rates, first 60 shown. Updated 2026-12-16.</summary>
+<summary>Table as text: published 2026-12-17 by Bank of Lithuania — 87 rates, first 60 shown. Updated 2026-12-17.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
@@ -41,42 +41,42 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 | EUR | ALL | reference | 89.81847 |
 | EUR | AMD | reference | 395.23418 |
 | EUR | ARS | reference | 1748.67825 |
-| EUR | AUD | reference | 1.6661 |
+| EUR | AUD | reference | 1.6723 |
 | EUR | AZN | reference | 1.8644 |
 | EUR | BAM | reference | 1.95583 |
 | EUR | BDT | reference | 136.78397 |
 | EUR | BHD | reference | 0.41349 |
 | EUR | BOB | reference | 12.99175 |
-| EUR | BRL | reference | 6.2064 |
+| EUR | BRL | reference | 6.1585 |
 | EUR | BYN | reference | 3.29809 |
-| EUR | CAD | reference | 1.549 |
-| EUR | CHF | reference | 0.9321 |
+| EUR | CAD | reference | 1.5461 |
+| EUR | CHF | reference | 0.9326 |
 | EUR | CLP | reference | 1128.33601 |
-| EUR | CNY | reference | 7.1896 |
+| EUR | CNY | reference | 7.1843 |
 | EUR | COP | reference | 3896.75681 |
-| EUR | CZK | reference | 24.494 |
+| EUR | CZK | reference | 24.519 |
 | EUR | DJF | reference | 195.16104 |
 | EUR | DKK | reference | 7.4758 |
 | EUR | DZD | reference | 150.35399 |
 | EUR | EGP | reference | 60.09719 |
 | EUR | ETB | reference | 179.21858 |
-| EUR | GBP | reference | 0.83685 |
+| EUR | GBP | reference | 0.83885 |
 | EUR | GEL | reference | 2.84064 |
 | EUR | GHS | reference | 12.98188 |
 | EUR | GNF | reference | 9736.7885 |
-| EUR | HKD | reference | 8.408 |
-| EUR | HUF | reference | 368.45 |
-| EUR | IDR | reference | 19765.89 |
-| EUR | ILS | reference | 3.6025 |
-| EUR | INR | reference | 98.7385 |
+| EUR | HKD | reference | 8.3858 |
+| EUR | HUF | reference | 367.48 |
+| EUR | IDR | reference | 19708.26 |
+| EUR | ILS | reference | 3.6166 |
+| EUR | INR | reference | 98.5785 |
 | EUR | IQD | reference | 1662.0666 |
 | EUR | IRR | reference | 2140467.6933 |
 | EUR | ISK | reference | 136.6 |
 | EUR | JOD | reference | 0.77737 |
-| EUR | JPY | reference | 173.92 |
+| EUR | JPY | reference | 173.42 |
 | EUR | KES | reference | 142.65706 |
 | EUR | KGS | reference | 95.89921 |
-| EUR | KRW | reference | 1439.89 |
+| EUR | KRW | reference | 1446.65 |
 | EUR | KWD | reference | 0.34304 |
 | EUR | KZT | reference | 502.32016 |
 | EUR | LBP | reference | 98287.78846 |
@@ -88,12 +88,12 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 | EUR | MKD | reference | 61.60265 |
 | EUR | MNT | reference | 3955.6308 |
 | EUR | MUR | reference | 51.36126 |
-| EUR | MXN | reference | 21.2325 |
-| EUR | MYR | reference | 4.4864 |
+| EUR | MXN | reference | 21.263 |
+| EUR | MYR | reference | 4.4753 |
 | EUR | MZN | reference | 70.19523 |
 | EUR | NGN | reference | 1500.39335 |
-| EUR | NOK | reference | 10.845 |
-| EUR | NZD | reference | 2.0054 |
+| EUR | NOK | reference | 10.8365 |
+| EUR | NZD | reference | 2.0058 |
 | EUR | PAB | reference | 1.09635 |
 | EUR | PEN | reference | 3.80598 |
 
